@@ -1,2 +1,3 @@
-# CNMP Lab 2 - Nhóm
-Thành viên phụ trách: dacchieu
+# CNMP Lab 2 - Nhom 2 thanh vien
+
+Thanh vien phu trach: (chua cap nhat)
