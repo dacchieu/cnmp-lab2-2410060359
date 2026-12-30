@@ -3,5 +3,4 @@
 ## Chạy kiểm thử
 
 ```bash
-### 3. Đánh dấu đã giải quyết xung đột
-py -m pytest -v
+py -m pytest -v ### 3. Đánh dấu đã giải quyết xung đột
