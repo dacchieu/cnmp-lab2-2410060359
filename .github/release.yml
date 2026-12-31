@@ -1,0 +1,19 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+  categories:
+    - title: Tinh nang moi
+      labels:
+        - enhancement
+        - feat
+    - title: Sua loi
+      labels:
+        - bug
+        - fix
+    - title: Cap nhat phu thuoc
+      labels:
+        - dependencies
+    - title: Thay doi khac
+      labels:
+        - "*"
