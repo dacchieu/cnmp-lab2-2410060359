@@ -1,0 +1,5 @@
+# Default code owners
+* @dacchieu @tdthuy2410060359
+
+# CI workflows and repo config owned by team lead
+/.github/ @dacchieu
